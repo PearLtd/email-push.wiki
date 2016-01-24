@@ -11,6 +11,11 @@ Here I found a way to manually install `opkg` on Kong Mod and enable it to insta
 4. [This](http://www.dd-wrt.com/wiki/index.php/Optware_on_K3-AC-ARM) is a modified [`optware_setup`](http://debian.keithdunnett.net/ddwrt/optware_setup) that helps resolve the problem. But in Kong Mod, there is a new problem: wget/curl are compiled with no SSL/TLS support. 
 5. Find the URL strings start with `https` in [`optware_setup`](http://debian.keithdunnett.net/ddwrt/optware_setup). Use my own web server, I made small modifications, resulting in 2 files [optware_setup](http://pear.ac.cn:8080/R8000/optware_setup) and [functions.sh](http://pear.ac.cn:8080/R8000/functions.sh). SCP them into `/opt/` of your router, then execute... 
 
+6. Install the latest `libc`. Do not forget to specify the path of `opkg.conf`. Like: 
+`opkg install libc_1.1.11-1_bcm53xx.ipk -f /opt/etc/opkg.conf`
+
+7. Install the latest `postfix` or `nail` (your packages)...
+
 Here are `mailx` and `postfix` e-mail servers successfully (manually) installed: 
 
 ![https://scontent.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/12541157_818951768215457_6586430469098209348_n.jpg?oh=3c4d3b8ac296d49858d9a4c0440ca0bf&oe=5734214D](https://scontent.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/12541157_818951768215457_6586430469098209348_n.jpg?oh=3c4d3b8ac296d49858d9a4c0440ca0bf&oe=5734214D)
