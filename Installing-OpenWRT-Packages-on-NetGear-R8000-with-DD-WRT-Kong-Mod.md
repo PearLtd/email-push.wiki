@@ -1,8 +1,11 @@
 The targeted devices are NetGear R7000/R8000, especially the latter. 
 By far there is no official DD-WRT ROM for R8000. The only stable ROM is [Kong Mod](http://www.desipro.de/ddwrt/K3-AC-Arm/). 
 
-Kong has a [simple tutorial](http://tips.desipro.de/2013/04/17/simple-opkg-tutorial/) for installing OPKG on his DD-WRT ROM. However, he deleted his own [package repository](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=940601&sid=cb38b2151628350540ecc9d689d1944d)in late 2014 due to some [reasons](http://n3yang.com/archives/2014/10/30/%E8%A7%A3%E5%86%B3%E5%88%B7dd-wrt-kongac-build%E5%90%8E%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8ipkg-update/). 
+Kong has a [simple tutorial](http://tips.desipro.de/2013/04/17/simple-opkg-tutorial/) for installing OPKG on his DD-WRT ROM. However, he deleted his own [package repository](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=940601&sid=cb38b2151628350540ecc9d689d1944d) in late 2014 due to some [reasons](http://n3yang.com/archives/2014/10/30/%E8%A7%A3%E5%86%B3%E5%88%B7dd-wrt-kongac-build%E5%90%8E%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8ipkg-update/). 
 
+Here I found a way to manually install `opkg` on Kong Mod and enable it to install any OpenWRT `.ipk` package: 
+
+1. 
 
 http://n3yang.com/archives/2014/10/30/%E8%A7%A3%E5%86%B3%E5%88%B7dd-wrt-kongac-build%E5%90%8E%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8ipkg-update/
 
