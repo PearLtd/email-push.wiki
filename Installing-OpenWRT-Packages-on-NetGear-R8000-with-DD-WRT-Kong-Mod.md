@@ -13,7 +13,7 @@ Here I found a way to manually install `opkg` on Kong Mod and enable it to insta
 
 Here are `mailx` and `postfix` e-mail servers successfully (manually) installed: 
 
-![http://r.photo.store.qq.com/psb?/V11gojp52QkSdp/JHiDqUG9CFnjkhFXAQtxmEzylbKGekI.OFTn2jEU29I!/r/dHIBAAAAAAAA&d=1](http://r.photo.store.qq.com/psb?/V11gojp52QkSdp/JHiDqUG9CFnjkhFXAQtxmEzylbKGekI.OFTn2jEU29I!/r/dHIBAAAAAAAA&d=1)
+![https://scontent.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/12541157_818951768215457_6586430469098209348_n.jpg?oh=3c4d3b8ac296d49858d9a4c0440ca0bf&oe=5734214D](https://scontent.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/12541157_818951768215457_6586430469098209348_n.jpg?oh=3c4d3b8ac296d49858d9a4c0440ca0bf&oe=5734214D)
 
 ![http://r.photo.store.qq.com/psb?/V11gojp52QkSdp/JHiDqUG9CFnjkhFXAQtxmEzylbKGekI.OFTn2jEU29I!/r/dHIBAAAAAAAA&d=1](e-mail servers on NetGear R8000)
 
