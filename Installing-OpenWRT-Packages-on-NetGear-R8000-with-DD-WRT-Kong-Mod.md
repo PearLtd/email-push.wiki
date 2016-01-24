@@ -6,7 +6,7 @@ Kong has a [simple tutorial](http://tips.desipro.de/2013/04/17/simple-opkg-tutor
 Here I found a way to manually install `opkg` on Kong Mod and enable it to install any OpenWRT `.ipk` package: 
 
 1. Prepare a USB drive and plug it into your R8000. 
-2. Log in `192.168.1.1`, `Services`--->`USB`, copy the UUID of your USB drive and mount it to `/opt`.
+2. Log in `192.168.1.1`, `Services`==>`USB`, copy the UUID of your USB drive and mount it to `/opt`.
 3. Kong Mod has a `bootstrap`script to install opkg, though the addresses in it are not accessible now. You may `vi` to view it. 
 4. [This](http://www.dd-wrt.com/wiki/index.php/Optware_on_K3-AC-ARM) is a modified [`optware_setup`](http://debian.keithdunnett.net/ddwrt/optware_setup) that helps resolve the problem. But in Kong Mod, there is a new problem: wget/curl are compiled with no SSL/TLS support. 
 5. Find the URL strings start with `https` in [`optware_setup`](http://debian.keithdunnett.net/ddwrt/optware_setup). Use my own web server, I made small modifications, resulting in 2 files [optware_setup](http://pear.ac.cn:8080/r8000/optware_setup) and [functions.sh](http://pear.ac.cn:8080/r8000/functions.sh). SCP them into `/opt/` of your router, then execute... 
