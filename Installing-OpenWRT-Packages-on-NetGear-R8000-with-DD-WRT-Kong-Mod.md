@@ -5,7 +5,10 @@ Kong has a [simple tutorial](http://tips.desipro.de/2013/04/17/simple-opkg-tutor
 
 Here I found a way to manually install `opkg` on Kong Mod and enable it to install any OpenWRT `.ipk` package: 
 
-1. 
+1. Prepare a USB drive and plug it into your R8000. 
+2. Log in `192.168.1.1`, `Services`->`USB`, copy the UUID of your USB drive and mount it to `/opt`.
+3. Kong Mod has a `bootstrap`script to install opkg, though the addresses in it are not accessible now. You may `vi` to view it. 
+4. 
 
 http://n3yang.com/archives/2014/10/30/%E8%A7%A3%E5%86%B3%E5%88%B7dd-wrt-kongac-build%E5%90%8E%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8ipkg-update/
 
@@ -14,6 +17,7 @@ http://tips.desipro.de/2013/04/17/simple-opkg-tutorial/
 http://www.dd-wrt.com/wiki/index.php/Optware_on_K3-AC-ARM
 http://debian.keithdunnett.net/ddwrt/optware_setup
 http://www.howtogeek.com/98408/how-to-install-additional-software-on-your-router-dd-wrt/
+http://ganky.vicp.net/?id=4
 http://n3yang.com/archives/2014/10/30/%E8%A7%A3%E5%86%B3%E5%88%B7dd-wrt-kongac-build%E5%90%8E%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8ipkg-update/
 https://wiki.openwrt.org/toh/netgear/r7000?s[]=r7000
 https://wiki.openwrt.org/toh/netgear/r8000
