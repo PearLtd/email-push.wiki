@@ -1,22 +1,22 @@
-** ssh to the router: 
+#### ssh to the router: 
 ``` Bash
 ssh root@192.168.1.1
 ```
-** Download the official OpenWrt ROM 
+#### Download the official OpenWrt ROM 
 ``` Bash
 wget https://downloads.openwrt.org/snapshots/trunk/bcm53xx/generic/openwrt-bcm53xx-netgear-r8000-squashfs.chk
 ```
 
-** Using a Hex/Binary Editor, like `vim`, `PilotEdit`, to delete the beginning 58 bytes of the .chk file. 
+#### Using a Hex/Binary Editor, like `vim`, `PilotEdit`, to delete the beginning 58 bytes of the .chk file. 
 
-** Flash the ROM
+#### Flash the ROM
 ``` Bash
 mtd -r write openwrt-bcm53xx-netgear-r8000-squashfs.chk firmware
 ```
 
-** Reboot
+#### Reboot
 
-** ssh to the router, install LuCI. 
+#### ssh to the router, install LuCI. 
 ``` Bash
 opkg update
 opkg install luci
@@ -32,4 +32,4 @@ Start and enable the built-in web server
 /etc/init.d/uhttpd enable
 ```
 
-** Browse `http://192.168.1.1`, set anything you want...
+#### Browse `http://192.168.1.1`, set anything you want...
