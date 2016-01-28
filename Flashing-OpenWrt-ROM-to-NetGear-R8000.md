@@ -1,8 +1,7 @@
-# ssh to the router: 
+** ssh to the router: 
 ``` Bash
 ssh root@192.168.1.1
 ```
-
 ** Download the official OpenWrt ROM 
 ``` Bash
 wget https://downloads.openwrt.org/snapshots/trunk/bcm53xx/generic/openwrt-bcm53xx-netgear-r8000-squashfs.chk
