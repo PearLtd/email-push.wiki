@@ -8,6 +8,7 @@ wget https://downloads.openwrt.org/snapshots/trunk/bcm53xx/generic/openwrt-bcm53
 ```
 
 #### Using a Hex/Binary Editor, like `vim`, `PilotEdit`, to delete the beginning 58 bytes of the .chk file. 
+The modified file should start with `HDR0`.
 
 #### Flash the ROM
 ``` Bash
