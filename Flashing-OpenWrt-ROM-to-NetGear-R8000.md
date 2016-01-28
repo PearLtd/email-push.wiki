@@ -26,7 +26,7 @@ You may also want to install a language pack:
 ``` Bash
 opkg list | grep luci-i18n-
 opkg install luci-i18n-xxx-zh-cn
-``` Bash
+```
 Start and enable the built-in web server
 ``` Bash
 /etc/init.d/uhttpd start
