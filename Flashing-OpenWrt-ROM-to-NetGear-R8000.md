@@ -17,6 +17,9 @@ mtd -r write openwrt-bcm53xx-netgear-r8000-squashfs.chk firmware
 
 #### Reboot
 
+#### [Optional] Change/Clone Mac Address if necessary
+http://www.8devices.com/wiki/openwrt:recipes:change_mac_address
+
 #### ssh to the router, install LuCI. 
 ``` Bash
 opkg update
