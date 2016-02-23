@@ -1,4 +1,4 @@
-# Configure Postfix on OPenWRT
+# Configure Postfix on OpenWRT
  
 [postfix-on-openwrt](http://openwrt-devel.openwrt.narkive.com/uOHcPQ5r/postfix-on-openwrt)
 ```Bash
